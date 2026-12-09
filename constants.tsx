@@ -242,39 +242,28 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          <strong>SouqPass</strong> is an all-in-one payment and business
-          management platform powered by Coopbank of Oromia, built to help
-          Ethiopian businesses accept payments, manage operations, and access
-          financing from a single dashboard.
+          <strong>SouqPass</strong> is Coopbank&apos;s all-in-one payment and
+          business management platform for Ethiopian businesses.
         </p>
-        <p className="mb-2 font-semibold">Core Features</p>
-        <ul className="list-disc pl-6 space-y-2">
+        <ul className="list-disc pl-6 space-y-1">
           <li>
-            <strong>Fee-Free ETHQR Payments:</strong> Accept instant payments
-            from 30+ Ethiopian banks with 0% transaction fees and free ETHQR
-            delivery within 1 hour.
+            <strong>Fee-Free ETHQR Payments:</strong> 0% fees, 30+ banks.
           </li>
           <li>
-            <strong>Cashback &amp; Debit Cards:</strong> Earn up to 0.8%
-            cashback and unlock free SouqPass merchant debit cards as
-            transaction volume grows.
+            <strong>Cashback &amp; Debit Cards:</strong> Up to 0.8% cashback.
           </li>
           <li>
-            <strong>Buy Now, Pay Later:</strong> Allow customers to split
-            purchases into installments while merchants receive payment upfront.
+            <strong>Buy Now, Pay Later:</strong> Customers pay in installments,
+            you get paid upfront.
           </li>
           <li>
-            <strong>Revenue-Based Financing:</strong> Access collateral-free
-            working capital (e.g., offers up to ETB 250,000 based on 3 months of
-            revenue) with a{" "}
-            <strong>cash-flow based credit repayment</strong> method, where
-            repayment is structured as a share of daily sales rather than fixed
-            monthly installments.
+            <strong>Revenue-Based Financing:</strong> Collateral-free capital
+            up to ETB 250,000 with{" "}
+            <strong>cash-flow based credit repayment</strong> from daily sales.
           </li>
           <li>
-            <strong>Operations &amp; Reporting:</strong> Includes real-time
-            inventory tracking, expense management, sales-team logins, business
-            reports, and developer API keys.
+            <strong>Operations &amp; Reporting:</strong> Inventory, expenses,
+            reports, and API keys.
           </li>
         </ul>
       </div>
