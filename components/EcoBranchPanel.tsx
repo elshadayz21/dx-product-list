@@ -95,7 +95,7 @@ export default function EcoBranchPanel({
         role="dialog"
         aria-modal="true"
         aria-hidden={!open}
-        aria-label="CoopBank Eco-Branches"
+        aria-label="Coopbank Eco-Branches"
       >
         <div
           className={cn(
@@ -114,7 +114,7 @@ export default function EcoBranchPanel({
                 <Leaf className="h-4 w-4" />
               </div>
               <h2 className="text-sm sm:text-base font-semibold">
-                CoopBank Eco-Branches
+                Coopbank Eco-Branches
               </h2>
               <span className="text-[10px] bg-white/15 px-2 py-0.5 rounded-full font-medium tracking-wide">
                 Live Map
@@ -146,7 +146,7 @@ export default function EcoBranchPanel({
             <main className="flex-1 min-w-0 min-h-0 bg-slate-50 iframe-host">
               <iframe
                 src={iframeUrl}
-                title="CoopBank Eco-Branches Map"
+                title="Coopbank Eco-Branches Map"
                 allowFullScreen
               />
             </main>

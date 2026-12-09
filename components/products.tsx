@@ -107,7 +107,7 @@ export default function ProductPage({ onOpenEcoBranch }: ProductPageProps) {
     () => [
       {
         value: "dxvalleyProducts",
-        label: "CoopBank",
+        label: "Coopbank",
         icon: Building2,
         count: productCounts.coopBank,
       },

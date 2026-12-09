@@ -9,8 +9,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "DxValley — CoopBank Product Showcase",
-  description: "Explore CoopBank's innovative digital products and solutions.",
+  title: "DxValley — Coopbank Product Showcase",
+  description: "Explore Coopbank's innovative digital products and solutions.",
 };
 
 export default function RootLayout({

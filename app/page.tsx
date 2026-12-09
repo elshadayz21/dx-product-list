@@ -219,7 +219,7 @@ const Page = () => {
             </button>
 
             <p className="text-slate-600 text-[11px] mt-6">
-              DxValley ©  CoopBank Innovation Hub
+              DxValley ©  Coopbank Innovation Hub
             </p>
           </div>
         </div>
@@ -272,11 +272,11 @@ const Page = () => {
 
               <div className="h-4 w-px bg-white/10" />
 
-              {/* CoopBank Logo */}
+              {/* Coopbank Logo */}
               <div className="flex items-center">
                 <Image
                   src="/coop-bank-logo.png"
-                  alt="CoopBank"
+                  alt="Coopbank"
                   width={90}
                   height={32}
                   className="h-6 w-auto object-contain brightness-110 drop-shadow-sm"

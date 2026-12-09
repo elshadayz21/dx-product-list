@@ -13,7 +13,7 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          <span className="font-semibold">CoopStream</span> is CoopBank&apos;s
+          <span className="font-semibold">CoopStream</span> is Coopbank&apos;s
           <strong> digital loan origination platform </strong>that automates the entire loan process.</p>
 
         <p className="mb-2 font-semibold">What this means for customers?</p>
@@ -115,7 +115,7 @@ export const products: Product[] = [
       <div>
         <p className="mb-2">
           Our Diaspora Banking platform allow Diasporas who reside and work
-          outside the country to <strong> create CoopBank account</strong> from
+          outside the country to <strong> create Coopbank account</strong> from
           wherever they are.
         </p>
         <p>
@@ -171,7 +171,7 @@ export const products: Product[] = [
 
   {
     id: 4,
-    name: "Coop Remit",
+    name: "CoopRemit",
     description: (
       <div>
         {/* The Smarter Way to Send Money Home. Support your family and loved ones with a remittance service you can trust. Coop Remit makes international money transfers fast, simple, and affordable. Whether it&apos;s for school fees, medical bills, or monthly support, we ensure your hard-earned money reaches its destination safely. */}
@@ -242,18 +242,41 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          Souqpass, a fully fledged inventory system powered by the Cooperative
-          Bank of Oromia and developed in collaboration with the World Bank to
-          pilot <strong> Revenue-Based Financing (RBF) </strong>, is a financial
-          platform offering innovative solutions for businesses and MSMEs. It
-          primarily serves as an inventory platform that delivers{" "}
-          <strong>
-            Revenue-Based Financing (RBF), a cash-flow based credit repayment
-            method
-          </strong>
-          , supporting business growth through flexible funding aligned with
-          revenue streams.
+          <strong>SouqPass</strong> is an all-in-one payment and business
+          management platform powered by Coopbank of Oromia, built to help
+          Ethiopian businesses accept payments, manage operations, and access
+          financing from a single dashboard.
         </p>
+        <p className="mb-2 font-semibold">Core Features</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong>Fee-Free ETHQR Payments:</strong> Accept instant payments
+            from 30+ Ethiopian banks with 0% transaction fees and free ETHQR
+            delivery within 1 hour.
+          </li>
+          <li>
+            <strong>Cashback &amp; Debit Cards:</strong> Earn up to 0.8%
+            cashback and unlock free SouqPass merchant debit cards as
+            transaction volume grows.
+          </li>
+          <li>
+            <strong>Buy Now, Pay Later:</strong> Allow customers to split
+            purchases into installments while merchants receive payment upfront.
+          </li>
+          <li>
+            <strong>Revenue-Based Financing:</strong> Access collateral-free
+            working capital (e.g., offers up to ETB 250,000 based on 3 months of
+            revenue) with a{" "}
+            <strong>cash-flow based credit repayment</strong> method, where
+            repayment is structured as a share of daily sales rather than fixed
+            monthly installments.
+          </li>
+          <li>
+            <strong>Operations &amp; Reporting:</strong> Includes real-time
+            inventory tracking, expense management, sales-team logins, business
+            reports, and developer API keys.
+          </li>
+        </ul>
       </div>
     ),
     link: "https://souqpass.coopbankoromiasc.com/",
@@ -296,7 +319,7 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          Coop Recon is a powerful tool designed by CoopBank to streamline{" "}
+          Coop Recon is a powerful tool designed by Coopbank to streamline{" "}
           <strong>reconciliation processes </strong> both within the bank and
           with external banks and systems. It automates the matching of
           transactions, ensuring that all accounts are accurately balanced and
@@ -359,11 +382,11 @@ export const products: Product[] = [
   },
   {
     id: 10,
-    name: "Coop Ambition",
+    name: "CoopAmbition",
     description: (
       // <div>
       //   <p className="mb-2">
-      //     Coop Ambition is CoopBank&apos;s dedicated{" "}
+      //     Coop Ambition is Coopbank&apos;s dedicated{" "}
       //     <strong>learning and development platform</strong>, designed to
       //     provide employees with access to a wide range of educational
       //     resources. This platform supports continuous learning and professional
@@ -373,7 +396,7 @@ export const products: Product[] = [
       // </div>
       <div>
         <p className="mb-2">
-          Coop Ambition is CoopBank&apos;s{" "}
+          Coop Ambition is Coopbank&apos;s{" "}
           <strong>learning and training platform</strong>, introduced during
           staff onboarding to support continuous professional growth. It offers
           35 courses across{" "}
@@ -447,7 +470,7 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          <strong>Michu</strong> is CoopBank&apos;s pioneering non-collateral
+          <strong>Michu</strong> is Coopbank&apos;s pioneering non-collateral
           digital lending platform—the first in Ethiopia to offer loans without
           requiring collateral.
         </p>
@@ -485,7 +508,7 @@ export const products: Product[] = [
   },
   {
     id: 12,
-    name: "Michu Mizan",
+    name: "MichuMizan",
     description: (
       <div>
         <p className="mb-2">
@@ -516,7 +539,7 @@ export const products: Product[] = [
       <div>
         <p className="mb-2">
           <p>
-            <strong>Coopay-Ebirr</strong> is CoopBank&apos;s digital mobile
+            <strong>Coopay-Ebirr</strong> is Coopbank&apos;s digital mobile
             wallet, built in partnership with Ebirr— Ethiopia&apos;s{" "}
             <strong>second-largest mobile money platform</strong>. From airtime
             top-ups and nationwide transfers to payments for{" "}
@@ -562,7 +585,7 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          The Equb app by CoopBank digitizes the traditional Ethiopian practice
+          The Equb app by Coopbank digitizes the traditional Ethiopian practice
           of rotating savings and credit. It allows users to easily join or
           create Equb groups, contributing and receiving funds securely through
           their smartphones.
@@ -618,11 +641,11 @@ export const products: Product[] = [
   },
   {
     id: 16,
-    name: "Coop App",
+    name: "CoopApp",
     description: (
       <div>
         <p className="mb-2">
-          <strong>Coop App</strong> is CoopBank’s omni-channel platform for
+          <strong>CoopApp</strong> is Coopbank’s omni-channel platform for
           mobile and web, built for both retail and business users.
         </p>
         <p className="mb-2">
@@ -633,6 +656,15 @@ export const products: Product[] = [
           Businesses benefit from advanced{" "}
           <strong>authentication and authorization</strong> for multi-user
           access and approval workflows—scalable for any size.
+        </p>
+        <p className="mb-2">
+          <strong>CoopApp Alhuda</strong> is the companion Sharia-compliant
+          mobile app for Coopbank&apos;s{" "}
+          <strong>Alhuda Interest-Free Banking</strong> customers, supervised
+          by a Sharia Advisory Committee. It offers
+          balance and transaction history, transfers (own account, Coopbank,
+          other banks, and person-to-person), bill payments, top-ups, and a
+          Qibla locator.
         </p>
       </div>
     ),
@@ -645,12 +677,11 @@ export const products: Product[] = [
 
   {
     id: 13,
-    name: "Farm pass",
+    name: "FarmPass",
     description: (
       <div>
         <p className="mb-2">
-          <strong>FarmPass</strong> is an all-in-one digital marketplace that
-          drives efficiency across the ag-chain:
+          <strong>FarmPass</strong> is a supply chain ecosystem that drives efficiency across the ag-chain:
         </p>
         <ul>
           <li>
@@ -970,7 +1001,7 @@ export const products: Product[] = [
     // link: "https://coopbankoromia.com.et/about/eco-branches/",
     link: "https://eco-branches.vercel.app/",
     file: "",
-    moto: "Bank Smarter, Live Better",
+    moto: "Bank Smarter, Live Better.",
     video: "",
     imageUrl: "/global-msme-award.jpg",
     type: "dropdownMenu",
@@ -1113,7 +1144,7 @@ export const products: Product[] = [
     description: (
       <div>
         <p className="mb-2">
-          CoopBank Interactive GameHub for engaging visitor experiences and learning.
+          Coopbank Interactive GameHub for engaging visitor experiences and learning.
         </p>
       </div>
     ),

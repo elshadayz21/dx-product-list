@@ -61,7 +61,7 @@ const CooperativeVision = ({ className = "" }: CooperativeVisionProps) => {
                   <span className="font-semibold text-coopBlue">
                     Obbo Haile Gebre Lube
                   </span>
-                  , founding father of CoopBank.
+                  , founding father of Coopbank.
                 </span>
               </p>
             </div>

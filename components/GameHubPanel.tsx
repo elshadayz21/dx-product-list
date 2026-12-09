@@ -58,7 +58,7 @@ export default function GameHubPanel({
       role="dialog"
       aria-modal="true"
       aria-hidden={!open}
-      aria-label="CoopBank GameHub"
+      aria-label="Coopbank GameHub"
     >
       <div
         className={cn(
@@ -78,7 +78,7 @@ export default function GameHubPanel({
               <Gamepad2 className="h-4 w-4 text-white" />
             </div>
             <h2 className="text-sm sm:text-base font-bold tracking-tight">
-              CoopBank GameHub
+              Coopbank GameHub
             </h2>
             <span className="text-[10px] bg-white/20 px-2 py-0.5 rounded-full font-semibold tracking-wider uppercase">
               Interactive Portal
@@ -100,7 +100,7 @@ export default function GameHubPanel({
         <main className="flex-1 min-w-0 min-h-0 bg-slate-900 w-full h-full relative iframe-host">
           <iframe
             src={iframeUrl}
-            title="CoopBank GameHub"
+            title="Coopbank GameHub"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowFullScreen
           />
