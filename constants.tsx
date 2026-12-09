@@ -243,27 +243,33 @@ export const products: Product[] = [
       <div>
         <p className="mb-2">
           <strong>SouqPass</strong> is Coopbank&apos;s all-in-one payment and
-          business management platform for Ethiopian businesses.
+          business management platform, helping Ethiopian businesses accept
+          payments, manage operations, and access financing from a single
+          dashboard.
         </p>
         <ul className="list-disc pl-6 space-y-1">
           <li>
-            <strong>Fee-Free ETHQR Payments:</strong> 0% fees, 30+ banks.
+            <strong>Fee-Free ETHQR Payments:</strong> Accept instant payments
+            from 30+ banks with 0% fees and free ETHQR delivery within 1 hour.
           </li>
           <li>
-            <strong>Cashback &amp; Debit Cards:</strong> Up to 0.8% cashback.
+            <strong>Cashback &amp; Debit Cards:</strong> Earn up to 0.8%
+            cashback and unlock free merchant debit cards.
           </li>
           <li>
-            <strong>Buy Now, Pay Later:</strong> Customers pay in installments,
-            you get paid upfront.
+            <strong>Buy Now, Pay Later:</strong> Customers pay in installments
+            while you get paid upfront.
           </li>
           <li>
             <strong>Revenue-Based Financing:</strong> Collateral-free capital
             up to ETB 250,000 with{" "}
-            <strong>cash-flow based credit repayment</strong> from daily sales.
+            <strong>cash-flow based credit repayment</strong> as a share of
+            daily sales.
           </li>
           <li>
-            <strong>Operations &amp; Reporting:</strong> Inventory, expenses,
-            reports, and API keys.
+            <strong>Operations &amp; Reporting:</strong> Inventory tracking,
+            expense management, sales-team logins, business reports, and API
+            keys.
           </li>
         </ul>
       </div>
