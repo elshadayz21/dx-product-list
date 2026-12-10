@@ -261,10 +261,9 @@ export const products: Product[] = [
             while you get paid upfront.
           </li>
           <li>
-            <strong>Revenue-Based Financing:</strong> Collateral-free capital
-            up to ETB 250,000 with{" "}
-            <strong>cash-flow based credit repayment</strong> as a share of
-            daily sales.
+            <strong>Revenue-Based Financing:</strong> Collateral-free working
+            capital with <strong>cash-flow based credit repayment</strong> as a
+            share of daily sales.
           </li>
           <li>
             <strong>Operations &amp; Reporting:</strong> Inventory tracking,
@@ -712,14 +711,14 @@ export const products: Product[] = [
     moto: "",
     video: "",
     imageUrl: "/products/Farmpass.jpg",
-    vslaPhotos: [
-      {
-        // src: "/numbers-on-farmpass.jpg",
-        src: "/Farmpass-2026-09-04 161401.png",
+    // vslaPhotos: [
+    //   {
+    //     // src: "/numbers-on-farmpass.jpg",
+    //     src: "/Farmpass-2026-09-04 161401.png",
 
-        alt: "numbers-on-farmpass",
-      },
-    ],
+    //     alt: "numbers-on-farmpass",
+    //   },
+    // ],
     //  imageUrl: "/products/Mastercard Community Pass Hi-Res Logo.png",
     type: "",
     // iframeUrls: ["https://agrilm-pilot.agtuall.com/"],
