@@ -169,12 +169,19 @@ export default function ProductPage({ onOpenEcoBranch }: ProductPageProps) {
   const mediaContent = useMemo(() => {
     if (!selectedProduct) return [];
     const items: ContentItem[] = [];
-    if (selectedProduct.videos)
-      selectedProduct.videos.forEach((v) => items.push({ type: "video", src: v }));
-    if (selectedProduct.vslaPhotos)
-      selectedProduct.vslaPhotos.forEach((p) =>
+    const addVideos = () =>
+      selectedProduct.videos?.forEach((v) => items.push({ type: "video", src: v }));
+    const addPhotos = () =>
+      selectedProduct.vslaPhotos?.forEach((p) =>
         items.push({ type: "image", src: p.src, alt: p.alt })
       );
+    if (selectedProduct.photosFirst) {
+      addPhotos();
+      addVideos();
+    } else {
+      addVideos();
+      addPhotos();
+    }
     if (selectedProduct.iframeUrls)
       selectedProduct.iframeUrls.forEach((url) =>
         items.push({ type: "iframe", src: url })

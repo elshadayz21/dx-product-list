@@ -801,6 +801,7 @@ export const products: Product[] = [
     video: "",
     videos: ["/furtuu-testimonial-video.mp4"],
     imageUrl: "/products/furtuu-Raboo-Coop.png",
+    photosFirst: true,
     vslaPhotos: [
       {
         src: "/furtuu-digital-input-financing.png",

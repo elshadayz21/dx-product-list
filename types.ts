@@ -14,6 +14,7 @@ export interface Product {
   type?:string;
   dashboard?: string;
   vslaPhotos?: VslaPhoto[];
+  photosFirst?: boolean;
   produtType?:string;
 
 }
@@ -49,4 +50,4 @@ export interface AwardCard {
   height?: number;
 }
 
-
+
