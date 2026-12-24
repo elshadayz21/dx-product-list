@@ -764,8 +764,10 @@ export const products: Product[] = [
       <div className="text-sm space-y-3">
         <p className="mb-2">
           {/* <strong>Furtuu</strong> is a closed ecosystem agri‑financing solution. It provides input financing through cashless, in‑kind loans bundled with insurance and market linkages, delivered via cooperatives and partner ecosystems. */}
-          <strong>Furtuu</strong> is a closed ecosystem agri‑financing solution. It offers input financing through cashless, in‑kind loans bundled with insurance and market linkages, delivered via cooperatives and partner networks. Loans are credit‑scored and monitored with satellite systems, using internal and external datasets, and designed for both conventional and IFB models.
-
+          <strong>Furtuu</strong> is a digital input financing platform built
+          with Rabobank. It offers cashless, in‑kind input loans bundled with
+          insurance and market linkage, delivered through cooperatives and
+          partner ecosystems, and credit‑scored and monitored by satellite.
         </p>
         <div className="mb-1 flex items-start gap-1">
           <p className="font-bold">•</p>
@@ -799,6 +801,12 @@ export const products: Product[] = [
     video: "",
     videos: ["/furtuu-testimonial-video.mp4"],
     imageUrl: "/products/furtuu-Raboo-Coop.png",
+    vslaPhotos: [
+      {
+        src: "/furtuu-digital-input-financing.png",
+        alt: "furtuu-digital-input-financing",
+      },
+    ],
     type: "",
     dashboard: "http://10.2.125.7:8089/superset/dashboard/84/?native_filters_key=zHklMBPs3FBuxRurICCWrO84YVruzob2-51kiwZ3b9ZSG3p-d321jw8k9mqMtf5v",
     iframeUrls: ["http://10.2.125.7:8089/superset/dashboard/84/?native_filters_key=zHklMBPs3FBuxRurICCWrO84YVruzob2-51kiwZ3b9ZSG3p-d321jw8k9mqMtf5v"],
