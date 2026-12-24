@@ -811,6 +811,10 @@ export const products: Product[] = [
         src: "/furtuu-digital-input-financing.png",
         alt: "furtuu-digital-input-financing",
       },
+      {
+        src: "/furtuu-loan-program-summary.png",
+        alt: "furtuu-loan-program-summary",
+      },
     ],
     type: "",
     dashboard: "http://10.2.125.7:8089/superset/dashboard/84/?native_filters_key=zHklMBPs3FBuxRurICCWrO84YVruzob2-51kiwZ3b9ZSG3p-d321jw8k9mqMtf5v",
