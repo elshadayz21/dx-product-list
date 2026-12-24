@@ -495,6 +495,10 @@ export const products: Product[] = [
         src: "/michu-comparision-to-other-Digital-lending-providers.jpeg",
         alt: "michu-comparision-to-other-Digital-lending-providers",
       },
+      {
+        src: "/michu-agri-product-comparison.png",
+        alt: "michu-agri-product-comparison",
+      },
       
     ],
     iframeUrls: [],
