@@ -250,16 +250,16 @@ export const products: Product[] = [
         <ul className="list-disc pl-6 space-y-1">
           <li>
             <strong>Fee-Free ETHQR Payments:</strong> Accept instant payments
-            from 30+ banks with 0% fees and free ETHQR delivery within 1 hour.
+            from 30+ banks with 0% fees and free ETHQR.
           </li>
           <li>
             <strong>Cashback &amp; Debit Cards:</strong> Earn up to 0.8%
             cashback and unlock free merchant debit cards.
           </li>
-          <li>
+          {/* <li>
             <strong>Buy Now, Pay Later:</strong> Customers pay in installments
             while you get paid upfront.
-          </li>
+          </li> */}
           <li>
             <strong>Revenue-Based Financing:</strong> Collateral-free working
             capital with <strong>cash-flow based credit repayment</strong> as a
