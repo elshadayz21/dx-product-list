@@ -508,17 +508,51 @@ export const products: Product[] = [
     id: 12,
     name: "MichuMizan",
     description: (
+      // <div>
+      //   <p className="mb-2">
+      //     Designed for the Muslim community, MichuMizan offers a convenient and
+      //     accessible way to access{" "}
+      //     <strong className="font-bold">Murabaha financial services.</strong>
+      //   </p>
+      //   <p>
+      //     This app aims to be a Sharia-compliant interest-free collateral-less
+      //     lending platform, addressing the financial needs of the Muslim
+      //     community.
+      //   </p>
+      // </div>
       <div>
-        <p className="mb-2">
-          Designed for the Muslim community, MichuMizan offers a convenient and
-          accessible way to access{" "}
-          <strong className="font-bold">Murabaha financial services.</strong>
+        <p className="mb-3 font-semibold text-lg">
+          Michu-Mizan: Collateral-Free Shariah-Compliant Digital Financing
         </p>
-        <p>
-          This app aims to be a Sharia-compliant interest-free collateral-less
-          lending platform, addressing the financial needs of the Muslim
-          community.
+        <p className="mb-4">
+          Coopbank&apos;s <strong className="font-bold">Michu-Mizan</strong> is
+          a digital-first financing solution and B2B marketplace designed to
+          empower formal MSMEs, micro-enterprises, and women entrepreneurs.
         </p>
+        <ul className="list-disc pl-5 space-y-2">
+          <li>
+            <strong className="font-bold">Inclusive Ethical Financing:</strong>{" "}
+            Open to all formal businesses operating halal activities, regardless
+            of owner background or religion.
+          </li>
+          <li>
+            <strong className="font-bold">Murabaha Model:</strong> Trade-backed
+            asset purchases with transparent, fixed profit margins and zero
+            interest (riba) or compounding fees.
+          </li>
+          <li>
+            <strong className="font-bold">Halal Gebeya Marketplace:</strong>{" "}
+            Connects MSME buyers directly to verified manufacturers,
+            wholesalers, and distributors for instant product selection and
+            fulfillment.
+          </li>
+          <li>
+            <strong className="font-bold">Targeted Solutions:</strong> Features
+            specialized tiers such as Mizan-Yusra (tailored for women-owned
+            businesses with zero processing fees) and Mizan-Tajir (for
+            micro-businesses seeking higher limits).
+          </li>
+        </ul>
       </div>
     ),
     link: "http://dfs.coopbank.local/mizan",
