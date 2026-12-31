@@ -521,36 +521,23 @@ export const products: Product[] = [
       //   </p>
       // </div>
       <div>
-        <p className="mb-3 font-semibold text-lg">
-          Michu-Mizan: Collateral-Free Shariah-Compliant Digital Financing
-        </p>
-        <p className="mb-4">
+        <p className="mb-3">
           Coopbank&apos;s <strong className="font-bold">Michu-Mizan</strong> is
-          a digital-first financing solution and B2B marketplace designed to
-          empower formal MSMEs, micro-enterprises, and women entrepreneurs.
+          a collateral-free, Sharia-compliant digital financing solution and
+          B2B marketplace for MSMEs and women entrepreneurs.
         </p>
-        <ul className="list-disc pl-5 space-y-2">
+        <ul className="list-disc pl-5 space-y-1">
           <li>
-            <strong className="font-bold">Inclusive Ethical Financing:</strong>{" "}
-            Open to all formal businesses operating halal activities, regardless
-            of owner background or religion.
+            <strong className="font-bold">Murabaha model:</strong> Fixed profit
+            margins, zero interest (riba).
           </li>
           <li>
-            <strong className="font-bold">Murabaha Model:</strong> Trade-backed
-            asset purchases with transparent, fixed profit margins and zero
-            interest (riba) or compounding fees.
+            <strong className="font-bold">Halal Gebeya:</strong> Connects buyers
+            to verified suppliers and distributors.
           </li>
           <li>
-            <strong className="font-bold">Halal Gebeya Marketplace:</strong>{" "}
-            Connects MSME buyers directly to verified manufacturers,
-            wholesalers, and distributors for instant product selection and
-            fulfillment.
-          </li>
-          <li>
-            <strong className="font-bold">Targeted Solutions:</strong> Features
-            specialized tiers such as Mizan-Yusra (tailored for women-owned
-            businesses with zero processing fees) and Mizan-Tajir (for
-            micro-businesses seeking higher limits).
+            <strong className="font-bold">Open to all:</strong> Any formal
+            business in halal activities, regardless of religion.
           </li>
         </ul>
       </div>
