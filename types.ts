@@ -14,7 +14,8 @@ export interface Product {
   type?:string;
   dashboard?: string;
   vslaPhotos?: VslaPhoto[];
-  photosFirst?: boolean;
+  /** Position among the photos where videos are inserted (default 0 = videos first). */
+  videoIndex?: number;
   produtType?:string;
 
 }
