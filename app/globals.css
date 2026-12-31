@@ -176,6 +176,17 @@
  * backdrop-filter, opacity < 1, or transform compositing. Keep iframe
  * hosts on a plain opaque layer.
  */
+/*
+ * Older TV browsers (LG webOS, Chromium < 87) ignore the `inset` shorthand
+ * that Tailwind's inset-0 emits. Longhand fallback keeps overlays in place.
+ */
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
 .iframe-host {
   position: relative;
   width: 100%;

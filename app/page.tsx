@@ -369,8 +369,7 @@ const Page = () => {
               className="h-full min-h-0 rounded-2xl overflow-hidden flex flex-col border border-slate-200/80 tv-iframe-shell"
               style={{
                 boxShadow: "0 4px 32px rgba(0,0,0,0.06)",
-                background: "rgba(255,255,255,0.85)",
-                backdropFilter: "blur(12px)",
+                background: "#fff",
               }}
             >
               <ProductPage onOpenEcoBranch={() => setShowEcoBranch(true)} />

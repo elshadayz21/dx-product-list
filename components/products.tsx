@@ -287,15 +287,25 @@ export default function ProductPage({ onOpenEcoBranch }: ProductPageProps) {
                   }`}
                 >
                   {showDashboard && selectedProduct.dashboard ? (
-                    <div className="w-full h-full relative bg-slate-900 overflow-hidden">
-                      <div
-                        className="iframe-host w-full h-full"
-                        aria-hidden
-                      />
+                    // Explicit top/left/width/height instead of `inset-0`: older
+                    // TV browsers (LG webOS, Chromium < 87) don't support the
+                    // `inset` shorthand, which pushed the iframe out of view.
+                    <div
+                      className="bg-white"
+                      style={{ position: "relative", width: "100%", height: "100%", minHeight: 360 }}
+                    >
                       <iframe
                         src={selectedProduct.dashboard}
                         title={`${selectedProduct.name} Dashboard`}
-                        className="absolute inset-0 w-full h-full border-0 bg-white"
+                        style={{
+                          position: "absolute",
+                          top: 0,
+                          left: 0,
+                          width: "100%",
+                          height: "100%",
+                          border: 0,
+                          background: "#fff",
+                        }}
                         allowFullScreen
                       />
                     </div>
