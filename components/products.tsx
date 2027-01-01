@@ -22,6 +22,7 @@ import { products } from "@/constants";
 import YouTubePlayer from "./YouTubePlayer";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import MixedContentSlider from "./MixedContentSlider";
+import SafeIframe from "./SafeIframe";
 import { cn } from "@/lib/utils";
 import {
   DropdownMenu,
@@ -287,14 +288,13 @@ export default function ProductPage({ onOpenEcoBranch }: ProductPageProps) {
                   }`}
                 >
                   {showDashboard && selectedProduct.dashboard ? (
-                    // Explicit top/left/width/height instead of `inset-0`: older
-                    // TV browsers (LG webOS, Chromium < 87) don't support the
-                    // `inset` shorthand, which pushed the iframe out of view.
+                    // SafeIframe shows an "Open dashboard" button when an http
+                    // dashboard is blocked inside the https (Vercel) page.
                     <div
                       className="bg-white"
                       style={{ position: "relative", width: "100%", height: "100%", minHeight: 360 }}
                     >
-                      <iframe
+                      <SafeIframe
                         src={selectedProduct.dashboard}
                         title={`${selectedProduct.name} Dashboard`}
                         style={{
@@ -306,7 +306,6 @@ export default function ProductPage({ onOpenEcoBranch }: ProductPageProps) {
                           border: 0,
                           background: "#fff",
                         }}
-                        allowFullScreen
                       />
                     </div>
                   ) : showVideo && selectedProduct.video ? (

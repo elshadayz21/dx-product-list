@@ -8,6 +8,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import YouTubePlayer from "./YouTubePlayer";
 import Image from "next/image";
+import SafeIframe from "./SafeIframe";
 
 type ContentItem = {
   type: "video" | "image" | "iframe";
@@ -173,12 +174,10 @@ export default function MixedContentSlider({
               </button>
             )}
             {item.type === "iframe" && (
-              <iframe
+              <SafeIframe
                 src={item.src}
                 className="w-full h-full border-0 bg-white"
-                aria-label={item.alt || `Slide ${index + 1}`}
                 title={item.alt || `Slide ${index + 1}`}
-                allowFullScreen
               />
             )}
           </div>
